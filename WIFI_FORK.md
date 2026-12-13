@@ -269,9 +269,9 @@ the retries cost nothing when the token is healthy and ride out a brief blip.
 `SCREEN_WIFI` is the third non-splash screen (Usage → Bluetooth → Wi-Fi → Usage via
 PWR button). It shows:
 
-- **SSID** — stored network name in full
-- **Pass** — first character, `***`, last character (e.g. `C***5`)
-- **Token** — first 14 characters + `...` (e.g. `sk-ant-oat01-m...`)
+- **SSID** — stored network name (e.g. `ExampleNet`); over 16 characters, the first 13 + `...`
+- **Pass** — first character, `***`, last character (e.g. `e***s`)
+- **Token** — first 14 characters + `...` (e.g. `sk-ant-oat01-E...`)
 - **Start Hotspot** button — triggers `captive_portal_start()` immediately
 - Note line — "Configure via serial at 115200 baud" normally; "Join Wi-Fi: ClawdMeter
   / then open 192.168.4.1" when portal is active
